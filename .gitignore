@@ -1,0 +1,13 @@
+# Abaikan folder output, dokumen Word/Excel, dan dataset mentah berukuran besar
+output/
+*.docx
+*.doc
+*.xlsx
+*.parquet
+*.csv
+*.json
+*.txt
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
